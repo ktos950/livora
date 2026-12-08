@@ -1,23 +1,6 @@
 {
   "liverki": [
     {
-      "code": "6881",
-      "frakcja": "Policja",
-      "pojazd": "Stuttgart Runner Prisoner Transporter 2020",
-      "jakosc": 9,
-      "robux": 30,
-      "zl": 2,
-      "images": [
-        "6881-1.png",
-        "6881-2.png",
-        "6881-3.png",
-        "6881-4.png"
-      ],
-      "up": 0,
-      "down": 0,
-      "added": 1796765669819
-    },
-    {
       "code": "9876",
       "frakcja": "Służba Ochrony Państwa",
       "pojazd": "Falcon Scavenger Security 2013",
