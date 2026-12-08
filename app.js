@@ -295,5 +295,63 @@ $('okno').addEventListener('keydown', (ev) => {
   if (ev.key === 'ArrowRight') showImage(state.zdjecie + 1);
 });
 
+// ───────────────────────── KALENDARZ ADWENTOWY ─────────────────────────
+// Okienko 1 = 1%, okienko 24 = 50%. Otworzyć można tylko okienko z dzisiejszą datą (czas polski).
+// Kod ADWENT<dzień> bot przyjmuje wyłącznie w tym samym dniu, więc starych okienek nie da się użyć.
+const adventPercent = (day) => Math.round(1 + ((day - 1) * 49) / 23);
+function warsawToday() {
+  const parts = {};
+  for (const p of new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Warsaw', year: 'numeric', month: 'numeric', day: 'numeric' }).formatToParts(new Date())) {
+    parts[p.type] = Number(p.value);
+  }
+  return parts;
+}
+function renderAdvent() {
+  const today = warsawToday();
+  const active = today.month === 12 && today.day <= 24;
+  const key = `livora-adwent-${today.year}-${today.day}`;
+  let opened = false;
+  try { opened = localStorage.getItem(key) === '1'; } catch { /* brak pamięci przeglądarki */ }
+
+  $('okienka').replaceChildren(...Array.from({ length: 24 }, (_, n) => {
+    const day = n + 1;
+    const isToday = active && day === today.day;
+    const past = today.month === 12 ? day < today.day : today.month === 1;
+    const door = el('button', `door${isToday ? ' door-today' : past ? ' door-past' : ' door-locked'}${isToday && opened ? ' open' : ''}`);
+    door.type = 'button';
+    door.disabled = !isToday;
+    door.setAttribute('aria-label', isToday ? `Okienko ${day}, dzisiejsze. Kliknij, aby otworzyć.` : past ? `Okienko ${day}, już minęło.` : `Okienko ${day}, jeszcze zamknięte.`);
+
+    const inner = el('span', 'door-inner');
+    const front = el('span', 'door-front');
+    front.append(el('span', 'door-day', String(day)), el('span', 'door-state', isToday ? 'Otwórz' : past ? 'Minęło' : `${day} grudnia`));
+    const back = el('span', 'door-back');
+    back.append(el('span', 'door-percent', `-${adventPercent(day)}%`), el('span', 'door-code', `ADWENT${day}`), el('span', 'door-state', 'Kliknij, aby skopiować'));
+    inner.append(front, back);
+    door.append(inner);
+
+    if (isToday) {
+      door.addEventListener('click', () => {
+        if (!door.classList.contains('open')) {
+          door.classList.add('open', 'just-opened');
+          try { localStorage.setItem(key, '1'); } catch { /* brak pamięci przeglądarki */ }
+          toast(`Dzisiejszy rabat: -${adventPercent(day)}%`);
+        } else {
+          copyCode(`ADWENT${day}`);
+        }
+      });
+    }
+    return door;
+  }));
+
+  $('kalendarz-info').textContent = active
+    ? `Dziś jest ${today.day} grudnia. Otwórz okienko ${today.day}, skopiuj kod i wpisz go w polu „Kod rabatowy” przy otwieraniu ticketu na Discordzie. Kod działa tylko dzisiaj.`
+    : 'Kalendarz adwentowy działa od 1 do 24 grudnia.';
+}
+
+renderAdvent();
+// Po północy okienka przełączają się same.
+setInterval(renderAdvent, 60 * 1000);
+
 load();
 setInterval(load, 15000);
