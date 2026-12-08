@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Livora Studio - liverki ER:LC</title>
+  <meta name="description" content="Livora Studio: liverki ER:LC, ubrania, akcesoria, boty i serwery Discord. Przeglądaj ofertę i kup przez Discord.">
+  <link rel="icon" href="img/logo/livora-logo-kwadrat.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="glow glow-a" aria-hidden="true"></div>
+  <div class="glow glow-b" aria-hidden="true"></div>
+
+  <header class="nav">
+    <a class="brand" href="#top" aria-label="Livora Studio">
+      <img src="img/logo/livora-logo-kwadrat.png" alt="" width="44" height="44">
+    </a>
+    <nav class="links" aria-label="Główne menu">
+      <a href="#top">Strona główna</a>
+      <a href="#sklep">Sklep</a>
+      <a href="#oferta">Oferta</a>
+      <a href="#opinie">Opinie</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a class="btn btn-white btn-small" href="https://dc.gg/livora" target="_blank" rel="noopener">Dołącz na Discord</a>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <p class="pill"><span class="dot"></span> Studio liverek ER:LC</p>
+      <h1>Uwolnij <em>pełny</em> <span class="fade">potencjał</span></h1>
+      <p class="lead">swojego serwera ER:LC z Livora Studio</p>
+      <a class="btn btn-primary btn-wide" href="#sklep">Zobacz sklep</a>
+      <dl class="stats">
+        <div><dt id="stat-liverki">0</dt><dd>pozycji w sklepie</dd></div>
+        <div><dt id="stat-opinie">0</dt><dd>opinii klientów</dd></div>
+        <div><dt id="stat-srednia">-</dt><dd>średnia ocena</dd></div>
+      </dl>
+    </section>
+
+    <section class="section split">
+      <div class="split-copy">
+        <h2>Wyróżnij się na patrolu!</h2>
+        <p>Projektujemy liverki dla policji, ratownictwa, straży i innych służb, a także dla aut cywilnych. Każda praca przechodzi kontrolę jakości, zanim trafi do sklepu.</p>
+        <p>Nowe liverki z naszego Discorda pojawiają się na tej stronie automatycznie.</p>
+      </div>
+      <div class="split-art" id="hero-art" aria-hidden="true">
+        <div class="window-dots"><span></span><span></span><span></span></div>
+        <img src="img/logo/livora-logo.png" alt="">
+      </div>
+    </section>
+
+    <section class="section" id="sklep">
+      <p class="divider"><span>SKLEP</span></p>
+      <h2 class="center">Gotowe produkty, dodawane na żywo z Discorda.</h2>
+
+      <div class="tabs" id="kategorie" role="group" aria-label="Kategorie"></div>
+
+      <div class="toolbar">
+        <label class="search">
+          <span class="sr-only">Szukaj w sklepie</span>
+          <input id="szukaj" type="search" placeholder="Szukaj: nazwa, służba albo kod..." autocomplete="off">
+        </label>
+        <label class="select">
+          <span class="sr-only">Sortowanie</span>
+          <select id="sortuj">
+            <option value="nowe">Najnowsze</option>
+            <option value="tanie">Cena: od najniższej</option>
+            <option value="drogie">Cena: od najwyższej</option>
+            <option value="jakosc">Najwyższa jakość</option>
+            <option value="lubiane">Najbardziej lubiane</option>
+          </select>
+        </label>
+      </div>
+      <div class="chips" id="frakcje" role="group" aria-label="Filtr służb"></div>
+
+      <div class="grid" id="lista-liverek"></div>
+      <p class="empty" id="brak-liverek" hidden>Nic nie pasuje do filtrów.</p>
+    </section>
+
+    <section class="section" id="opinie">
+      <h2 class="center">Zaufali nam klienci!</h2>
+      <p class="sub center">Opinie dodawane na naszym Discordzie komendą /opinia</p>
+      <div class="rating" id="podsumowanie"></div>
+      <div class="reviews" id="lista-opinii"></div>
+    </section>
+
+    <section class="section" id="oferta">
+      <h2 class="center">Oferta</h2>
+      <p class="sub center">Zamówienia składasz przez ticket na Discordzie</p>
+      <div class="plans">
+        <article class="plan">
+          <h3>Boty Discord</h3>
+          <p>Bot pod Twój serwer RP: tickety, weryfikacja, panele i komendy na zamówienie.</p>
+          <p class="plan-price" id="cena-boty">Wycena w tickecie</p>
+          <ul>
+            <li>Projekt pod Twój serwer</li>
+            <li>Poprawki po oddaniu</li>
+          </ul>
+        </article>
+        <article class="plan plan-top">
+          <span class="plan-badge">Najpopularniejsze</span>
+          <h3>Liverki ER:LC</h3>
+          <p>Gotowe liverki ze sklepu albo projekt na zamówienie dla Twojej służby lub floty.</p>
+          <p class="plan-price" id="cena-liverki">Wycena w tickecie</p>
+          <ul>
+            <li>Policja, PRM, straż i inne służby</li>
+            <li>Auta cywilne</li>
+            <li>Płatność w Robuxach lub złotówkach</li>
+            <li>Kontrola jakości przed wydaniem</li>
+            <li>Podgląd przed zakupem</li>
+          </ul>
+          <a class="btn btn-primary" href="https://dc.gg/livora" target="_blank" rel="noopener">Zamów przez Discord</a>
+        </article>
+        <article class="plan">
+          <h3>Serwery Discord</h3>
+          <p>Kompletny serwer Discord pod RP: kanały, role, uprawnienia i panele.</p>
+          <p class="plan-price" id="cena-serwery">Wycena w tickecie</p>
+          <ul>
+            <li>Gotowa struktura kanałów i ról</li>
+            <li>Ustawione uprawnienia</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="section narrow" id="faq">
+      <h2>Najczęstsze pytania</h2>
+      <p class="sub">Odpowiedzi na najczęściej zadawane pytania.</p>
+      <div class="faq">
+        <details>
+          <summary>Co to Livora Studio?</summary>
+          <p>Studio tworzące liverki do ER:LC, a także ubrania, akcesoria, boty i serwery Discord pod serwery RP.</p>
+        </details>
+        <details>
+          <summary>Jak mogę kupić liverkę?</summary>
+          <p>Wybierz produkt w sklepie i skopiuj jego kod. Potem dołącz na dc.gg/livora, otwórz ticket na kanale „złóż-zamówienie” i podaj ten kod.</p>
+        </details>
+        <details>
+          <summary>Jak mogę zapłacić?</summary>
+          <p>W Robuxach albo w złotówkach. Obie ceny są podane przy każdym produkcie, a szczegóły płatności ustalasz w tickecie.</p>
+        </details>
+        <details>
+          <summary>Czy mogę zamówić własny projekt?</summary>
+          <p>Tak. W tickecie opisz, czego potrzebujesz, a zespół poda wycenę.</p>
+        </details>
+        <details>
+          <summary>Czy mogę udostępniać lub odsprzedawać liverki?</summary>
+          <p>Nie. Prace Livora Studio są chronione prawem autorskim. Kopiowanie, udostępnianie i odsprzedaż wymagają zgody studia.</p>
+        </details>
+        <details>
+          <summary>Gdzie mogę dodać opinię?</summary>
+          <p>Na naszym Discordzie komendą /opinia. Opinia pojawi się też na tej stronie.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="section cta" id="discord">
+      <h2 class="center">Chcesz zamówić coś dla siebie?</h2>
+      <p class="sub center">Wszystkie zakupy odbywają się na naszym Discordzie.</p>
+      <a class="btn btn-white btn-wide" href="https://dc.gg/livora" target="_blank" rel="noopener">Kup przez Discord</a>
+      <p class="cta-link">dc.gg/livora</p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-brand">
+      <div class="footer-logo">
+        <img src="img/logo/livora-logo-kwadrat.png" alt="" width="52" height="52">
+        <span>Livora Studio</span>
+      </div>
+      <p class="status"><span class="dot"></span> Sklep połączony z Discordem</p>
+    </div>
+    <div>
+      <h4>Mapa strony</h4>
+      <a href="#top">Strona główna</a>
+      <a href="#sklep">Sklep</a>
+      <a href="#oferta">Oferta</a>
+      <a href="#faq">Najczęstsze pytania</a>
+    </div>
+    <div>
+      <h4>Społeczność</h4>
+      <a href="https://dc.gg/livora" target="_blank" rel="noopener">Discord</a>
+      <a href="#opinie">Opinie</a>
+    </div>
+    <div>
+      <h4>Kontakt</h4>
+      <a href="https://dc.gg/livora" target="_blank" rel="noopener">Ticket na Discordzie</a>
+      <span>Strona nie jest powiązana z Roblox ani twórcami ER:LC.</span>
+    </div>
+  </footer>
+
+  <dialog class="modal" id="okno">
+    <button class="modal-close" id="okno-zamknij" type="button" aria-label="Zamknij">×</button>
+    <div class="modal-gallery">
+      <img id="okno-zdjecie" alt="">
+      <button class="arrow arrow-left" id="okno-wstecz" type="button" aria-label="Poprzednie zdjęcie">‹</button>
+      <button class="arrow arrow-right" id="okno-dalej" type="button" aria-label="Następne zdjęcie">›</button>
+      <div class="thumbs" id="okno-miniatury"></div>
+    </div>
+    <div class="modal-info">
+      <p class="eyebrow" id="okno-frakcja"></p>
+      <h3 id="okno-pojazd"></h3>
+      <p class="modal-desc" id="okno-opis" hidden></p>
+      <dl class="specs">
+        <div><dt>Kod</dt><dd id="okno-kod"></dd></div>
+        <div id="okno-jakosc-pole"><dt>Jakość</dt><dd id="okno-jakosc"></dd></div>
+        <div><dt>Cena</dt><dd id="okno-cena"></dd></div>
+        <div id="okno-glosy-pole"><dt>Głosy</dt><dd id="okno-glosy"></dd></div>
+      </dl>
+      <button class="btn btn-ghost" id="okno-kopiuj" type="button">Skopiuj kod</button>
+      <a class="btn btn-primary" href="https://dc.gg/livora" target="_blank" rel="noopener">Kup przez Discord</a>
+      <p class="hint">Na Discordzie otwórz ticket na kanale „złóż-zamówienie” i podaj skopiowany kod.</p>
+    </div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>

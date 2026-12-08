@@ -1,0 +1,93 @@
+{
+  "liverki": [
+    {
+      "code": "7301",
+      "frakcja": "Państwowe Ratownictwo Medyczne",
+      "pojazd": "Stuttgart Runner Prisoner Transport 2020",
+      "jakosc": 9,
+      "robux": 35,
+      "zl": 2.5,
+      "images": [
+        "7301-1.png",
+        "7301-2.png",
+        "7301-3.png"
+      ],
+      "up": 1,
+      "down": 0,
+      "added": 1796662467862
+    },
+    {
+      "code": "4502",
+      "frakcja": "Inspekcja Transportu Drogowego",
+      "pojazd": "Stuttgart Runner Prisoner Transport 2020",
+      "jakosc": 7,
+      "robux": 34,
+      "zl": 1.5,
+      "images": [
+        "4502.png"
+      ],
+      "up": 1,
+      "down": 0,
+      "added": 1796651872171
+    },
+    {
+      "code": "8905",
+      "frakcja": "Inne służby",
+      "pojazd": "Falcon Interceptor Sedan 2017",
+      "jakosc": 9,
+      "robux": 40,
+      "zl": 3,
+      "images": [
+        "8905.png"
+      ],
+      "up": 0,
+      "down": 0,
+      "added": 1796651590519
+    }
+  ],
+  "produkty": [
+    {
+      "code": "5027",
+      "kategoria": "Ubrania",
+      "nazwa": "Mundur PRM",
+      "opis": "Cały mundur PRM",
+      "robux": 0,
+      "zl": 0,
+      "images": [
+        "5027-1.png"
+      ],
+      "added": 1796725975339
+    }
+  ],
+  "kategorie": [
+    "Liverki",
+    "Ubrania",
+    "Akcesoria",
+    "Boty Discord",
+    "Serwery Discord"
+  ],
+  "opinie": [
+    {
+      "stars": 5,
+      "product": "test",
+      "text": "test",
+      "at": 1796671369484,
+      "author": "Klient #5593"
+    },
+    {
+      "stars": 4,
+      "product": "test",
+      "text": "test",
+      "at": 1796670723244,
+      "author": "Klient #5593"
+    },
+    {
+      "stars": 5,
+      "product": "test",
+      "text": "test",
+      "at": 1796670698723,
+      "author": "Klient #5593"
+    }
+  ],
+  "discord": "https://dc.gg/livora"
+}
