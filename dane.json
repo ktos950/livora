@@ -1,20 +1,6 @@
 {
   "liverki": [
     {
-      "code": "7135",
-      "frakcja": "Policja",
-      "pojazd": "test",
-      "jakosc": 7,
-      "robux": 0,
-      "zl": 0,
-      "images": [
-        "7135-1.png"
-      ],
-      "up": 0,
-      "down": 0,
-      "added": 1796732527906
-    },
-    {
       "code": "7301",
       "frakcja": "Państwowe Ratownictwo Medyczne",
       "pojazd": "Stuttgart Runner Prisoner Transport 2020",
