@@ -306,12 +306,23 @@ function warsawToday() {
   }
   return parts;
 }
+// Losuje tajny kod LIV08-XXXXXXXXXX. Rabat wynika z samego kodu (skrót SHA-256) i bot liczy go identycznie,
+// więc nie da się dopisać sobie większej zniżki ani zgadnąć cudzego kodu.
+async function drawAdventCode(year, day) {
+  const alphabet = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
+  const token = [...crypto.getRandomValues(new Uint8Array(10))].map((b) => alphabet[b % 32]).join('');
+  const hash = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(`livora-adwent|${year}|${day}|${token}`));
+  const percent = 1 + (new DataView(hash).getUint32(0) % adventPercent(day));
+  return { code: `LIV${String(day).padStart(2, '0')}-${token}`, percent };
+}
 function renderAdvent() {
   const today = warsawToday();
   const active = today.month === 12 && today.day <= 24;
-  const key = `livora-adwent-${today.year}-${today.day}`;
-  let opened = false;
-  try { opened = localStorage.getItem(key) === '1'; } catch { /* brak pamięci przeglądarki */ }
+  const key = `livora-adwent-kod-${today.year}-${today.day}`;
+  let saved = null;
+  try { saved = JSON.parse(localStorage.getItem(key)); } catch { /* brak pamięci przeglądarki */ }
+  if (!saved || typeof saved.code !== 'string' || typeof saved.percent !== 'number') saved = null;
+  const opened = !!saved;
 
   $('okienka').replaceChildren(...Array.from({ length: 24 }, (_, n) => {
     const day = n + 1;
@@ -326,26 +337,42 @@ function renderAdvent() {
     const front = el('span', 'door-front');
     front.append(el('span', 'door-day', String(day)), el('span', 'door-state', isToday ? 'Otwórz' : past ? 'Minęło' : `${day} grudnia`));
     const back = el('span', 'door-back');
-    back.append(el('span', 'door-percent', `-${adventPercent(day)}%`), el('span', 'door-code', `ADWENT${day}`), el('span', 'door-state', 'Kliknij, aby skopiować'));
+    const percentEl = el('span', 'door-percent', isToday && saved ? `-${saved.percent}%` : '?');
+    const codeEl = el('span', 'door-code', isToday && saved ? saved.code : '');
+    back.append(percentEl, codeEl, el('span', 'door-state', 'Kliknij, aby skopiować'));
     inner.append(front, back);
     door.append(inner);
 
     if (isToday) {
-      door.addEventListener('click', () => {
-        if (!door.classList.contains('open')) {
-          door.classList.add('open', 'just-opened');
-          try { localStorage.setItem(key, '1'); } catch { /* brak pamięci przeglądarki */ }
-          toast(`Dzisiejszy rabat: -${adventPercent(day)}%`);
-        } else {
-          copyCode(`ADWENT${day}`);
+      let mine = saved;
+      let busy = false;
+      door.addEventListener('click', async () => {
+        if (mine) {
+          if (!door.classList.contains('open')) door.classList.add('open');
+          else copyCode(mine.code);
+          return;
         }
+        if (busy) return;
+        busy = true;
+        try {
+          mine = await drawAdventCode(today.year, day);
+        } catch {
+          busy = false;
+          toast('Ta przeglądarka nie obsługuje losowania. Spróbuj w innej.');
+          return;
+        }
+        try { localStorage.setItem(key, JSON.stringify(mine)); } catch { /* brak pamięci przeglądarki */ }
+        percentEl.textContent = `-${mine.percent}%`;
+        codeEl.textContent = mine.code;
+        door.classList.add('open', 'just-opened');
+        toast(`Wylosowano rabat -${mine.percent}%!`);
       });
     }
     return door;
   }));
 
   $('kalendarz-info').textContent = active
-    ? `Dziś jest ${today.day} grudnia. Otwórz okienko ${today.day}, skopiuj kod i wpisz go w polu „Kod rabatowy” przy otwieraniu ticketu na Discordzie. Kod działa tylko dzisiaj.`
+    ? `Dziś jest ${today.day} grudnia. Otwórz okienko ${today.day} i wylosuj rabat od 1% do ${adventPercent(today.day)}%. Dostaniesz własny tajny kod: działa tylko dzisiaj i tylko raz. Wpisz go w polu „Kod rabatowy” przy otwieraniu ticketu na Discordzie.`
     : 'Kalendarz adwentowy działa od 1 do 24 grudnia.';
 }
 

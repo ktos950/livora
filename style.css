@@ -150,7 +150,8 @@ h2 { margin: 0; font-size: clamp(28px, 3.6vw, 44px); font-weight: 800; letter-sp
 .door-state { color: var(--muted); font-size: 12px; font-weight: 600; }
 .door-back .door-state { color: rgba(255, 255, 255, 0.85); font-size: 10px; }
 .door-percent { font-size: 34px; font-weight: 900; line-height: 1; }
-.door-code { padding: 3px 8px; border-radius: 7px; background: rgba(4, 10, 24, 0.45); font-family: Consolas, monospace; font-size: 13px; font-weight: 700; }
+.door-code { max-width: 92%; padding: 3px 6px; border-radius: 7px; background: rgba(4, 10, 24, 0.45); font-family: Consolas, monospace; font-size: 11px; font-weight: 700; line-height: 1.25; text-align: center; overflow-wrap: anywhere; }
+.door-code:empty { display: none; }
 .door-locked { opacity: 0.55; }
 .door-past { opacity: 0.3; }
 .door-past .door-day { text-decoration: line-through; }
