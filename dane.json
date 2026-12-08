@@ -1,6 +1,22 @@
 {
   "liverki": [
     {
+      "code": "2945",
+      "frakcja": "Straż Miejska",
+      "pojazd": "Stuttgart Runner Pirsoner Transport 2020",
+      "jakosc": 8,
+      "robux": 35,
+      "zl": 1.75,
+      "images": [
+        "2945-1.png",
+        "2945-2.png",
+        "2945-3.png"
+      ],
+      "up": 0,
+      "down": 0,
+      "added": 1796745606995
+    },
+    {
       "code": "7699",
       "frakcja": "Inspekcja Transportu Drogowego",
       "pojazd": "BKM Munich 2020",
