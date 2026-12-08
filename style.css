@@ -105,6 +105,7 @@ h1 .fade { background: linear-gradient(90deg, #ffffff, #8b8fa0); -webkit-backgro
 h2 { margin: 0; font-size: clamp(28px, 3.6vw, 44px); font-weight: 800; letter-spacing: -0.02em; line-height: 1.15; }
 .lead { margin: 0 0 56px; color: var(--muted); font-size: clamp(18px, 2.2vw, 30px); }
 .sub { margin: 10px 0 0; color: var(--muted); font-size: 20px; }
+.note { margin: 14px auto 0; max-width: 720px; color: var(--muted); font-size: 15px; }
 .stats { display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; margin: 56px 0 0; }
 .stats div { min-width: 170px; padding: 18px 22px; background: rgba(20, 22, 29, 0.8); border: 1px solid var(--line); border-radius: var(--radius); }
 .stats dt { font-size: 32px; font-weight: 800; line-height: 1; }
