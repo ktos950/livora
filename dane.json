@@ -1,22 +1,6 @@
 {
   "liverki": [
     {
-      "code": "1923",
-      "frakcja": "Straż Pożarna",
-      "pojazd": "heavy rescue",
-      "jakosc": 7,
-      "robux": 30,
-      "zl": 1,
-      "images": [
-        "1923-1.png",
-        "1923-2.png",
-        "1923-3.png"
-      ],
-      "up": 1,
-      "down": 0,
-      "added": 1796749053793
-    },
-    {
       "code": "4303",
       "frakcja": "GOPR / TOPR / WOPR",
       "pojazd": "Falcon Interceptor Utility 2024",
