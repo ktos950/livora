@@ -241,24 +241,6 @@ input:focus, select:focus { outline: none; border-color: var(--blue); box-shadow
 .plan-top h3 { color: var(--blue); }
 .plan-badge { position: absolute; top: -22px; left: 50%; transform: translateX(-50%); padding: 8px 20px; border-radius: 999px; background: var(--blue-deep); color: #fff; font-size: 17px; white-space: nowrap; }
 
-/* Partnerzy */
-.partners { display: grid; gap: 26px; max-width: 980px; margin: 50px auto 0; }
-.partner { display: grid; grid-template-columns: 200px 1fr; gap: 36px; align-items: center; padding: 36px; color: var(--text); border: 1px solid rgba(30, 144, 255, 0.35); border-radius: 22px; background: radial-gradient(520px 300px at 0% 0%, rgba(30, 144, 255, 0.22), transparent 70%), linear-gradient(180deg, var(--panel-2), var(--panel)); box-shadow: 0 30px 80px rgba(0, 0, 0, 0.5); transition: transform 0.2s, border-color 0.2s, box-shadow 0.2s; }
-.partner:hover { transform: translateY(-4px); border-color: var(--blue); box-shadow: 0 30px 80px rgba(0, 0, 0, 0.55), 0 0 60px rgba(30, 144, 255, 0.22); }
-.partner > img { width: 200px; height: 200px; border-radius: 28px; object-fit: cover; box-shadow: 0 0 50px rgba(30, 144, 255, 0.35); }
-.partner-body { display: flex; flex-direction: column; align-items: flex-start; gap: 12px; }
-.partner-badge { padding: 6px 14px; border-radius: 999px; background: rgba(30, 144, 255, 0.16); border: 1px solid rgba(30, 144, 255, 0.45); color: #6db6ff; font-size: 12px; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; }
-.partner h3 { margin: 0; font-size: clamp(30px, 3.4vw, 42px); font-weight: 800; letter-spacing: -0.02em; line-height: 1.1; }
-.partner p { margin: 0; color: var(--muted); font-size: 17px; }
-.partner .partner-lead { color: var(--text); font-size: 20px; font-weight: 600; }
-.partner .btn { margin-top: 8px; }
-.partner-link { color: #6db6ff; font-family: Consolas, monospace; font-weight: 700; font-size: 15px; }
-@media (max-width: 760px) {
-  .partner { grid-template-columns: 1fr; justify-items: center; text-align: center; padding: 28px 22px; }
-  .partner > img { width: 150px; height: 150px; }
-  .partner-body { align-items: center; }
-}
-
 /* FAQ */
 .faq { margin-top: 70px; }
 .faq details { border-bottom: 1px solid var(--line); }
