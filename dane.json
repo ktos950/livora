@@ -1,20 +1,6 @@
 {
   "liverki": [
     {
-      "code": "7485",
-      "frakcja": "Policja",
-      "pojazd": "audica",
-      "jakosc": 6,
-      "robux": 30,
-      "zl": 2,
-      "images": [
-        "7485-1.png"
-      ],
-      "up": 0,
-      "down": 0,
-      "added": 1797884872490
-    },
-    {
       "code": "6801",
       "frakcja": "Policja",
       "pojazd": "sprinter",
