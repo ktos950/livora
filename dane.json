@@ -1,208 +1,6 @@
 {
   "liverki": [
     {
-      "code": "5073",
-      "frakcja": "Straż Graniczna",
-      "pojazd": "Emergency Services Falcon Advance+ 2020",
-      "jakosc": 9,
-      "robux": 20,
-      "zl": 1,
-      "images": [
-        "5073-1.png",
-        "5073-2.png",
-        "5073-3.png",
-        "5073-4.png",
-        "5073-5.png"
-      ],
-      "up": 0,
-      "down": 0,
-      "added": 1796805154543
-    },
-    {
-      "code": "1654",
-      "frakcja": "Straż Graniczna",
-      "pojazd": "Falcon Global 350 2013",
-      "jakosc": 10,
-      "robux": 30,
-      "zl": 1.5,
-      "images": [
-        "1654-1.png",
-        "1654-2.png",
-        "1654-3.png",
-        "1654-4.png",
-        "1654-5.png"
-      ],
-      "up": 0,
-      "down": 0,
-      "added": 1796771269478
-    },
-    {
-      "code": "9801",
-      "frakcja": "Straż Pożarna",
-      "pojazd": "Heavy tanker 2014",
-      "jakosc": 10,
-      "robux": 30,
-      "zl": 1.5,
-      "images": [
-        "9801-1.png",
-        "9801-2.png",
-        "9801-3.png",
-        "9801-4.png"
-      ],
-      "up": 0,
-      "down": 0,
-      "added": 1796769028307
-    },
-    {
-      "code": "4492",
-      "frakcja": "Straż Pożarna",
-      "pojazd": "Bullhorn Pueblo Pursuit 2022",
-      "jakosc": 6,
-      "robux": 10,
-      "zl": 1,
-      "images": [
-        "4492-1.png",
-        "4492-2.png",
-        "4492-3.png",
-        "4492-4.png"
-      ],
-      "up": 1,
-      "down": 0,
-      "added": 1796766093266
-    },
-    {
-      "code": "9876",
-      "frakcja": "Służba Ochrony Państwa",
-      "pojazd": "Falcon Scavenger Security 2013",
-      "jakosc": 10,
-      "robux": 10,
-      "zl": 0.5,
-      "images": [
-        "9876-1.png",
-        "9876-2.png",
-        "9876-3.png",
-        "9876-4.png"
-      ],
-      "up": 0,
-      "down": 0,
-      "added": 1796762750059
-    },
-    {
-      "code": "5040",
-      "frakcja": "Straż Pożarna",
-      "pojazd": "Vinnimade Heavy Rotator 2013",
-      "jakosc": 9,
-      "robux": 40,
-      "zl": 2.5,
-      "images": [
-        "5040-1.png",
-        "5040-2.png",
-        "5040-3.png",
-        "5040-4.png"
-      ],
-      "up": 1,
-      "down": 0,
-      "added": 1796760436286
-    },
-    {
-      "code": "3954",
-      "frakcja": "Inne służby",
-      "pojazd": "Falcon Advance XET 2022",
-      "jakosc": 7,
-      "robux": 15,
-      "zl": 1,
-      "images": [
-        "3954-1.png",
-        "3954-2.png",
-        "3954-3.png",
-        "3954-4.png"
-      ],
-      "up": 0,
-      "down": 1,
-      "added": 1796751113950
-    },
-    {
-      "code": "1138",
-      "frakcja": "Pomoc drogowa",
-      "pojazd": "Vinnimade Heavy Wrecker 2013",
-      "jakosc": 3,
-      "robux": 0,
-      "zl": 0,
-      "images": [
-        "1138-1.png",
-        "1138-2.png"
-      ],
-      "up": 0,
-      "down": 0,
-      "added": 1796749922449
-    },
-    {
-      "code": "7465",
-      "frakcja": "Straż Pożarna",
-      "pojazd": "heavy rescue",
-      "jakosc": 7,
-      "robux": 15,
-      "zl": 1,
-      "images": [
-        "7465-1.png",
-        "7465-2.png",
-        "7465-3.png"
-      ],
-      "up": 1,
-      "down": 0,
-      "added": 1796749238194
-    },
-    {
-      "code": "4303",
-      "frakcja": "GOPR / TOPR / WOPR",
-      "pojazd": "Falcon Interceptor Utility 2024",
-      "jakosc": 9,
-      "robux": 0,
-      "zl": 0,
-      "images": [
-        "4303-1.png",
-        "4303-2.png",
-        "4303-3.png",
-        "4303-4.png"
-      ],
-      "up": 0,
-      "down": 0,
-      "added": 1796746000121
-    },
-    {
-      "code": "2945",
-      "frakcja": "Straż Miejska",
-      "pojazd": "Stuttgart Runner Pirsoner Transport 2020",
-      "jakosc": 8,
-      "robux": 35,
-      "zl": 1.75,
-      "images": [
-        "2945-1.png",
-        "2945-2.png",
-        "2945-3.png"
-      ],
-      "up": 0,
-      "down": 0,
-      "added": 1796745606995
-    },
-    {
-      "code": "7699",
-      "frakcja": "Inspekcja Transportu Drogowego",
-      "pojazd": "BKM Munich 2020",
-      "jakosc": 7,
-      "robux": 25,
-      "zl": 1,
-      "images": [
-        "7699-1.png",
-        "7699-2.png",
-        "7699-3.png",
-        "7699-4.png"
-      ],
-      "up": 1,
-      "down": 0,
-      "added": 1796742762292
-    },
-    {
       "code": "7301",
       "frakcja": "Państwowe Ratownictwo Medyczne",
       "pojazd": "Stuttgart Runner Prisoner Transport 2020",
@@ -214,9 +12,9 @@
         "7301-2.png",
         "7301-3.png"
       ],
-      "up": 2,
+      "up": 1,
       "down": 0,
-      "added": 1796662467000
+      "added": 1796666066000
     },
     {
       "code": "4502",
@@ -230,7 +28,7 @@
       ],
       "up": 1,
       "down": 0,
-      "added": 1796651872000
+      "added": 1796655472000
     },
     {
       "code": "8905",
@@ -244,7 +42,7 @@
       ],
       "up": 0,
       "down": 0,
-      "added": 1796651590000
+      "added": 1796655190000
     }
   ],
   "produkty": [
