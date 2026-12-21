@@ -1,20 +1,6 @@
 {
   "liverki": [
     {
-      "code": "6801",
-      "frakcja": "Policja",
-      "pojazd": "sprinter",
-      "jakosc": 10,
-      "robux": 35,
-      "zl": 2,
-      "images": [
-        "6801-1.png"
-      ],
-      "up": 1,
-      "down": 0,
-      "added": 1797884778037
-    },
-    {
       "code": "4479",
       "frakcja": "Straż Pożarna",
       "pojazd": "Red  Line Fire Engine",
