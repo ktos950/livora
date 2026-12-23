@@ -244,6 +244,13 @@
   "opinie": [
     {
       "stars": 5,
+      "product": "Liverki",
+      "text": "dojebane",
+      "at": 1798058247661,
+      "author": "Arab126"
+    },
+    {
+      "stars": 5,
       "product": "test",
       "text": "test",
       "at": 1796671369484,
