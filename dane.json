@@ -252,6 +252,18 @@
   ],
   "produkty": [
     {
+      "code": "6783",
+      "kategoria": "Akcesoria",
+      "nazwa": "Kamizelka PRM",
+      "opis": "DOSTĘPNA OD 24.12.2026",
+      "robux": 80,
+      "zl": 6,
+      "images": [
+        "6783-1.png"
+      ],
+      "added": 1798048282048
+    },
+    {
       "code": "5027",
       "kategoria": "Ubrania",
       "nazwa": "Mundur PRM",
