@@ -233,20 +233,7 @@
       "added": 1796655190000
     }
   ],
-  "produkty": [
-    {
-      "code": "5027",
-      "kategoria": "Ubrania",
-      "nazwa": "Mundur PRM",
-      "opis": "Cały mundur PRM",
-      "robux": 0,
-      "zl": 0,
-      "images": [
-        "5027-1.png"
-      ],
-      "added": 1796725975339
-    }
-  ],
+  "produkty": [],
   "kategorie": [
     "Liverki",
     "Ubrania",
